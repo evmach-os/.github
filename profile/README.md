@@ -11,14 +11,14 @@ outros têm o código disponível e são gratuitos até certo faturamento. Cada 
 | Projeto | O que faz | Situação | Licença |
 | --- | --- | --- | --- |
 | **[ModBridge](https://github.com/evmach-os/modbridge)** | Mods próprios para jogos de PC: jogar com amigos, VR e scripts em C#, Lua ou TypeScript. Os recursos variam por jogo | Em desenvolvimento, [com versão para baixar](https://github.com/evmach-os/modbridge/releases/latest) | Código aberto |
-| **[motor-llm](https://github.com/evmach-os/motor-llm)** | IA que roda no seu PC com Windows: texto, voz, imagem, 3D e som para outros programas | Protótipo utilizável, [com versão para baixar](https://github.com/evmach-os/motor-llm/releases/latest) | Código aberto |
+| **[Motor LLM](https://github.com/evmach-os/motor-llm)** | IA que roda no seu PC com Windows: texto, voz, imagem, 3D e som para outros programas | Protótipo utilizável, [com versão para baixar](https://github.com/evmach-os/motor-llm/releases/latest) | Código aberto |
 | **[Evengia](https://github.com/evmach-os/evengia)** | Engine de jogos em Rust em que o mundo é uma simulação de materiais, corpos e clima | Beta, por enquanto só compilando o código | Código disponível |
 
-O motor-llm é a IA opcional do ModBridge, e também funciona com qualquer outro programa.
+O Motor LLM é a IA opcional do ModBridge, e também funciona com qualquer outro programa.
 
 ## Quanto custa usar
 
-- **ModBridge e motor-llm:** gratuitos, também para uso comercial, pela AGPL-3.0. Quem distribui o programa, ou oferece uma versão
+- **ModBridge e Motor LLM:** gratuitos, também para uso comercial, pela AGPL-3.0. Quem distribui o programa, ou oferece uma versão
   modificada pela rede, precisa entregar o código-fonte sob a mesma licença. Para usar o código num produto fechado, há uma
   licença comercial.
 - **Evengia:** gratuita para estudo, uso pessoal, uso interno e uso comercial com até US$ 200 mil de receita bruta por ano. Acima
@@ -26,7 +26,7 @@ O motor-llm é a IA opcional do ModBridge, e também funciona com qualquer outro
 
 Isto é um resumo. Vale o texto da licença de cada projeto:
 [ModBridge](https://github.com/evmach-os/modbridge/blob/main/LICENCA.md),
-[motor-llm](https://github.com/evmach-os/motor-llm/blob/main/LICENCA.md) e
+[Motor LLM](https://github.com/evmach-os/motor-llm/blob/main/LICENCA.md) e
 [Evengia](https://github.com/evmach-os/evengia/blob/main/LICENCA.md).
 
 ## Participar
@@ -34,7 +34,7 @@ Isto é um resumo. Vale o texto da licença de cada projeto:
 - **Achou um problema ou tem uma ideia?** Abra uma issue no repositório do projeto.
 - **Quer enviar código?** Comece pelo guia de contribuição:
   [ModBridge](https://github.com/evmach-os/modbridge/blob/main/CONTRIBUTING.md),
-  [motor-llm](https://github.com/evmach-os/motor-llm/blob/main/CONTRIBUTING.md) ou
+  [Motor LLM](https://github.com/evmach-os/motor-llm/blob/main/CONTRIBUTING.md) ou
   [Evengia](https://github.com/evmach-os/evengia/blob/main/CONTRIBUTING.md).
 - **Outros assuntos:** <contato@evmach.com.br>
 
@@ -44,7 +44,7 @@ EvMach is a Brazilian software company. This is where we publish the projects yo
 
 - **[ModBridge](https://github.com/evmach-os/modbridge)**: our own mods for PC games, with co-op, VR and C#, Lua or TypeScript
   scripting. Features vary by game. Open source (AGPL-3.0) or commercial license.
-- **[motor-llm](https://github.com/evmach-os/motor-llm)**: a local AI engine for Windows that serves text, speech, image, 3D and
+- **[Motor LLM](https://github.com/evmach-os/motor-llm)**: a local AI engine for Windows that serves text, speech, image, 3D and
   sound generation to other programs. Open source (AGPL-3.0) or commercial license.
 - **[Evengia](https://github.com/evmach-os/evengia)**: a Rust game engine where the world is a simulation of materials, bodies and
   weather. Source-available: free up to US$ 200,000 of gross revenue per year, then 3% of the amount above that.
